@@ -1,8 +1,6 @@
 {
   "name": "Remix: Hold The W",
-  "description": "An interactive digital newspaper and playoff tracker for Women\u0027s Football, featuring brackets, MVP voting, and game recaps.",
+  "description": "Hold The W Issue #29 — Final 2026 Edition showcasing the 2026 League Champions (WNFC, WFA Pro, WFA D2, AWFL), Playoff Brackets, and Final 2026 Women's Football Rankings.",
   "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
