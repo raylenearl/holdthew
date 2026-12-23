@@ -84,7 +84,7 @@ export default function App() {
                 </h2>
 
                 <p className="font-serif text-amber-50/90 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto mb-8 text-center">
-                  The 2026 season has officially reached its climax, crowning four historic national league champions across North America. From Texas's flawless 6th IX Cup crown to New York's undefeated AWFL run, the gridiron has produced unprecedented athletic feats, record-setting individual performances, and unforgettable championship moments.
+                  The 2026 season ended with four champions who earned every inch: Texas closing a 9-0 campaign for a sixth straight IX Cup, Minnesota breaking through for its first national title in Canton, Baltimore capturing its first crown in 19 years, and New York running the table at 10-0 in Emerald Bowl III. Across every league, the year belonged to the teams that delivered when everything was on the line.
                 </p>
 
                 {/* 4 LEAGUE CHAMPIONS SUMMARY GRID */}
