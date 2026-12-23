@@ -50,6 +50,30 @@ export interface WfaTeam {
   narrative: string;
 }
 
+export interface Champion2026 {
+  id: string;
+  team: string;
+  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
+  logoUrl: string;
+  record: string;
+  trophyIcon: string;
+  coach: string;
+  finalsScore: string;
+  highlight: string;
+}
+
+export interface Final2026TeamRanking {
+  rank: number;
+  team: string;
+  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
+  record: string;
+  finish: string;
+  headCoach: string;
+  conferenceOrRegion: string;
+  logoUrl?: string;
+  badge?: string;
+}
+
 export interface PredictorPoll {
   rebellionVotes: number;
   spartansVotes: number;

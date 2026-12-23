@@ -1,4 +1,64 @@
-import { PlayoffGame, MvpCandidate, WfaTeam } from "./types";
+import { Champion2026, Final2026TeamRanking, PlayoffGame, MvpCandidate, WfaTeam } from "./types";
+
+export const CHAMPIONS_2026: Champion2026[] = [
+  {
+    id: "champ-wnfc",
+    team: "Texas Elite Spartans",
+    league: "WNFC",
+    logoUrl: "https://www.hostedlogos.com/football/wnfc/EliteSpartans_logo_large.png",
+    record: "9-0 Perfect",
+    trophyIcon: "🏆",
+    coach: "Odessa Jenkins",
+    finalsScore: "34 - 14",
+    highlight: "6th Consecutive IX Cup"
+  },
+  {
+    id: "champ-wfa-pro",
+    team: "Minnesota Vixen",
+    league: "WFA PRO",
+    logoUrl: "https://www.hostedlogos.com/football/wfa/Vixen_logo_large.png",
+    record: "8-1 National",
+    trophyIcon: "🏆",
+    coach: "Connor Lewis",
+    finalsScore: "42 - 14",
+    highlight: "1st National Title"
+  },
+  {
+    id: "champ-wfa-d2",
+    team: "Baltimore Nighthawks",
+    league: "WFA D2",
+    logoUrl: "https://www.hostedlogos.com/football/wfa/Nighthawks_logo_large.png",
+    record: "7-2 Division II",
+    trophyIcon: "🏆",
+    coach: "Mike Lynn",
+    finalsScore: "22 - 20",
+    highlight: "1st National Title"
+  },
+  {
+    id: "champ-awfl",
+    team: "New York Knockout",
+    league: "AWFL",
+    logoUrl: "https://www.hostedlogos.com/football/awfl/Knockout_logo_large.png",
+    record: "10-0 Undefeated",
+    trophyIcon: "🏆",
+    coach: "Lou Butts",
+    finalsScore: "19 - 8",
+    highlight: "Inaugural AWFL Championship"
+  }
+];
+
+export const FINAL_2026_TOP_26_TEAMS: Final2026TeamRanking[] = [
+  { rank: 1, team: "Texas Elite Spartans", league: "WNFC", record: "9-0", finish: "IX Cup Champions", headCoach: "Odessa Jenkins", conferenceOrRegion: "Eastern", logoUrl: "https://www.hostedlogos.com/football/wnfc/EliteSpartans_logo_large.png", badge: "National Champion" },
+  { rank: 2, team: "Minnesota Vixen", league: "WFA PRO", record: "8-1", finish: "WFA Pro Champions", headCoach: "Connor Lewis", conferenceOrRegion: "American", logoUrl: "https://www.hostedlogos.com/football/wfa/Vixen_logo_large.png", badge: "National Champion" },
+  { rank: 3, team: "Baltimore Nighthawks", league: "WFA D2", record: "7-2", finish: "WFA D2 Champions", headCoach: "Mike Lynn", conferenceOrRegion: "Northeast", logoUrl: "https://www.hostedlogos.com/football/wfa/Nighthawks_logo_large.png", badge: "National Champion" },
+  { rank: 4, team: "New York Knockout", league: "AWFL", record: "10-0", finish: "Emerald Bowl Champions", headCoach: "Lou Butts", conferenceOrRegion: "Northeast", logoUrl: "https://www.hostedlogos.com/football/awfl/Knockout_logo_large.png", badge: "National Champion" },
+  { rank: 5, team: "San Diego Rebellion", league: "WNFC", record: "7-1", finish: "IX Cup Finalists", headCoach: "Not listed", conferenceOrRegion: "Western", logoUrl: "https://www.hostedlogos.com/football/wnfc/Rebellion_logo_large.png" },
+  { rank: 6, team: "Salt Lake City Wildcats", league: "WFA PRO", record: "5-0", finish: "American Conference Finalists", headCoach: "Not listed", conferenceOrRegion: "American", logoUrl: "https://www.hostedlogos.com/football/wfa/Wildcats_logo_large.png" },
+  { rank: 7, team: "D.C. Divas", league: "WFA PRO", record: "4-1", finish: "Conference Semifinalists", headCoach: "Not listed", conferenceOrRegion: "American", logoUrl: "https://www.hostedlogos.com/football/wfa/Divas_logo_large.png" },
+  { rank: 8, team: "Pittsburgh Passion", league: "WFA PRO", record: "4-1", finish: "WFA Pro Finalists", headCoach: "Not listed", conferenceOrRegion: "National", logoUrl: "https://www.hostedlogos.com/football/wfa/Passion_logo_large.png" },
+  { rank: 9, team: "St. Louis Slam", league: "WFA PRO", record: "4-1", finish: "Conference Semifinalists", headCoach: "Not listed", conferenceOrRegion: "American", logoUrl: "https://www.hostedlogos.com/football/wfa/Slam_logo_large.png" },
+  { rank: 10, team: "Utah Falconz", league: "WNFC", record: "6-2", finish: "Western Conference Finalists", headCoach: "Not listed", conferenceOrRegion: "Western", logoUrl: "https://www.hostedlogos.com/football/wnfc/Falconz_logo_large.png" }
+];
 
 export const EASTERN_TEAM_SPARTANS = { name: "Texas Elite Spartans", logoUrl: "https://www.hostedlogos.com/football/wnfc/EliteSpartans_logo_large.png", seed: 1, conference: "Eastern" as const };
 export const EASTERN_TEAM_ATLANTA = { name: "Atlanta Truth", logoUrl: "https://www.hostedlogos.com/football/wnfc/Truth_logo_large.png", seed: 4, conference: "Eastern" as const };
