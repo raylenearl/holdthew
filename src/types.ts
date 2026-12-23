@@ -1,14 +1,56 @@
+export interface Top26TeamRanking {
+  rank: number;
+  team: string;
+  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
+  record: string;
+  w: number;
+  l: number;
+  t: number;
+  finish: string;
+  headCoach: string;
+  conferenceOrRegion: string;
+  badge?: string;
+  logoUrl?: string;
+}
+
+export interface ChampionLeague {
+  id: string;
+  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
+  team: string;
+  record: string;
+  logoUrl: string;
+  trophyIcon: string;
+  highlight: string;
+  keyStats: { label: string; value: string }[];
+  description: string;
+  coach: string;
+  finalsScore: string;
+}
+
+export interface Top26Player {
+  rank: number;
+  name: string;
+  team: string;
+  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
+  position: string;
+  category: "Offense" | "Defense" | "Offensive Line";
+  keyStats: string;
+  highlights: string;
+  accolades?: string;
+  photoUrl?: string;
+}
+
 export interface Team {
   name: string;
-  logoUrl: string;
+  logoUrl?: string;
   seed?: number;
-  conference: "Eastern" | "Western";
+  conference?: string;
 }
 
 export interface PlayoffGame {
   id: string;
-  round: "Semifinal" | "Championship";
-  conference: "Eastern" | "Western";
+  round: string;
+  conference: string;
   team1: Team;
   team2: Team;
   score1: number;
@@ -20,13 +62,25 @@ export interface PlayoffGame {
   date?: string;
 }
 
+export interface WfaPostseasonGame {
+  id: string;
+  week: "Week 1" | "Week 2" | "National Title";
+  gameLabel: string;
+  team1: string;
+  team2: string;
+  score1?: number;
+  score2?: number;
+  date: string;
+  status: "FINAL" | "SCHEDULED";
+}
+
 export interface MvpCandidate {
   id: string;
   name: string;
   team: string;
   logoUrl: string;
   position: string;
-  category: "Offense" | "Defense" | "Both";
+  category: "Offense" | "Defense";
   statsSummary: string;
   narrative: string;
   keyStats: {
@@ -50,28 +104,28 @@ export interface WfaTeam {
   narrative: string;
 }
 
-export interface Champion2026 {
-  id: string;
-  team: string;
-  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
-  logoUrl: string;
-  record: string;
-  trophyIcon: string;
-  coach: string;
-  finalsScore: string;
-  highlight: string;
-}
-
-export interface Final2026TeamRanking {
+export interface WfaStandingRow {
   rank: number;
   team: string;
-  league: "WNFC" | "WFA PRO" | "WFA D2" | "AWFL";
-  record: string;
-  finish: string;
-  headCoach: string;
-  conferenceOrRegion: string;
+  w: number;
+  l: number;
+  t: number;
+  pct: string;
+  pf: number;
+  pa: number;
+  home: string;
+  road: string;
+  conf: string;
+  nonConf: string;
+  streak: string;
   logoUrl?: string;
-  badge?: string;
+}
+
+export interface WfaRegionStandings {
+  regionName: string;
+  division: "PRO" | "DIV II";
+  conference: "American Conference" | "National Conference";
+  teams: WfaStandingRow[];
 }
 
 export interface PredictorPoll {

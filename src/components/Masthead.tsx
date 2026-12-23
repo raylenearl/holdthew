@@ -1,5 +1,5 @@
-import { useState, useEffect } from "react";
-import { Menu, X, Calendar, MapPin, Radio } from "lucide-react";
+import { useState } from "react";
+import { Radio } from "lucide-react";
 
 interface MastheadProps {
   onNavigate: (sectionId: string) => void;
@@ -10,28 +10,19 @@ export default function Masthead({ onNavigate, activeSection }: MastheadProps) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const headlines = [
-    "🔥 REBELLION DOMINANCE: San Diego defense hasn't allowed a single point in the postseason (2 shutouts)!",
-    "🏆 THE MATCHUP: Texas Elite Spartans (8-0) vs. San Diego Rebellion (7-1) set for Sunday, June 21, in Frisco, TX",
-    "⚡ WNFC FINALS SHUTOUTS: [West Champ] San Diego Rebellion (7-1) 20, Utah Falconz (6-2) 0 | [East Champ] Texas Elite Spartans (8-0) 33, Washington Prodigy (6-2) 6",
-    "🏈 WNFC SEMIFINALS: San Diego Rebellion (7-1) 30, LA Legends (4-3) 0 | Utah Falconz (6-2) 22, Kansas City Glory (4-3) 19 | Texas Elite Spartans (8-0) 27, Atlanta Truth (4-3) 6 | Washington Prodigy (6-2) 14, Mississippi Panthers (4-3) 13",
-    "🏆 WNFC WEST CONFERENCE MVPS: [Overall MVP] Katie Claxton | [Offensive MVP] Kesz Wesley | [Defensive MVP] Brittani Lusain",
-    "⭐ WNFC EAST CONFERENCE MVPS: [Overall MVP] Tara Thomas | [Offensive MVP] Maria Jackson | [Defensive MVP] Crystal Daniels",
-    "🏆 WFA PRO WEEK 7 SCORES: Minnesota Vixen (5-1) 55, Tampa Bay Inferno (1-4) 21 | D.C. Divas (4-1) 33, Pittsburgh Passion (4-1) 29 | St. Louis Slam (4-1) 62, Derby City Dynamite (3-2) 20",
-    "🏈 WFA PRO NATIONAL STANDINGS: Salt Lake City Wildcats (5-0) | Minnesota Vixen (5-1) | Cali War (4-1) | D.C. Divas (4-1) | Pittsburgh Passion (4-1) | St. Louis Slam (4-1) | Nevada Storm (3-2) | Cincinnati Cougars (2-3) | Houston Energy (2-3) | Mile High Blaze (2-3) | Tampa Bay Inferno (1-4)",
-    "🏈 WFA DIV II MIDWEST STANDINGS: Lansing Legacy (5-0) | Derby City Dynamite (3-2) | Michigan Mercenaries (3-2)",
-    "🏈 WFA DIV II SOUTHWEST STANDINGS: OKC Force (5-0) | Dallas Elite Mustangs (2-3) | Zydeco Spice (1-4)",
-    "🏈 WFA DIV II NORTHEAST STANDINGS: Tri State Warriors (5-0) | Richmond Black Widows (4-2) | Baltimore Nighthawks (3-2) | Maine Mayhem (3-2)",
-    "🏈 WFA DIV II SOUTHEAST STANDINGS: West Palm Beach Coyotes (4-1) | Atlanta Rage (3-2) | Jacksonville Dixie Blues (2-3)",
-    "📺 BROADCAST ADVISORY: IX Cup championship game will kick off live from and streaming on ESPN2 at 4:30 PM ET",
-    "🌟 RECORD BROKEN: Leilani Caamal (Storm LB) sets WNFC single-season record with 86 combined tackles!",
+    "🏆 2026 WOMEN'S FOOTBALL CHAMPIONS: WNFC: Texas Elite Spartans (9-0) | WFA PRO: Minnesota Vixen (8-1) | WFA D2: Baltimore Nighthawks (7-2) | AWFL: New York Knockout (10-0)!",
+    "⚔️ WNFC IX CUP FINALS: Texas Elite Spartans cap perfect 9-0 season with 34-14 victory over San Diego Rebellion for 6th consecutive national title!",
+    "👑 WFA PRO NATIONAL CHAMPIONSHIP: Minnesota Vixen (8-1) defeat Pittsburgh Passion 42-14 in Canton, OH on ESPN2 for 1st national title in franchise history!",
+    "🦅 WFA D2 NATIONAL CHAMPIONSHIP: Baltimore Nighthawks (7-2) edge OKC Force 22-20 in Canton, OH to capture 1st national title in 19-year history!",
+    "🥊 AWFL EMERALD BOWL III: Undefeated New York Knockout (10-0) defeat Carolina Stars 19-8 in San Antonio to claim inaugural AWFL crown!",
+    "🔥 FINAL 2026 RANKINGS: Top 10 Cross-League Women's Football Rankings live — Texas Elite Spartans (#1), Minnesota Vixen (#2), New York Knockout (#3), Baltimore Nighthawks (#4)!",
+    "⭐ WFA PRO AMERICAN FINAL: Minnesota Vixen rally from 14-0 down to stun previously undefeated Salt Lake Wildcats 23-20 on Michaela Duriskova's walk-off 39-yd FG!",
+    "👑 DOVE CROWN AWARD: Darcy Leslie honored for exemplary leadership and athletic impact across women's football.",
   ];
 
   const navItems = [
-    { id: "bracket", label: "Playoff Bracket" },
-    { id: "journeys", label: "Team Journeys" },
-    { id: "preview", label: "Championship Preview" },
-    { id: "mvp", label: "MVP Candidates" },
-    { id: "wfa", label: "WFA Pro Power" },
+    { id: "champions", label: "2026 Champions & Brackets" },
+    { id: "rankings", label: "Final 2026 Women's Football Rankings" },
   ];
 
   const handleNavClick = (id: string) => {
@@ -46,7 +37,7 @@ export default function Masthead({ onNavigate, activeSection }: MastheadProps) {
         {/* Top Header Grid */}
         <div className="flex border-b border-black/10 pb-4 justify-between items-center text-[10px] font-mono uppercase tracking-[0.2em] text-[#1A1A1A]/60 flex-wrap gap-x-6 gap-y-2">
           <div>
-            <span>Issue #28 (June 2026)</span>
+            <span>Issue #29 — Final 2026 Edition</span>
           </div>
           <div className="flex items-center gap-4 text-[9px] font-mono">
             <span className="opacity-40 uppercase tracking-widest">Follow:</span>
@@ -64,7 +55,7 @@ export default function Masthead({ onNavigate, activeSection }: MastheadProps) {
         {/* Big Editorial Title (Styled to exactly recreate the official transparent logo) */}
         <div className="text-center py-10 flex flex-col items-center">
           <div 
-            onClick={() => handleNavClick("bracket")}
+            onClick={() => handleNavClick("champions")}
             className="cursor-pointer select-none transition-all hover:opacity-90 flex items-center justify-center flex-wrap gap-x-4 sm:gap-x-6 text-[#1A1A1A]"
           >
             <span 
@@ -150,7 +141,7 @@ export default function Masthead({ onNavigate, activeSection }: MastheadProps) {
             }
             .animate-ticker-scroll {
               display: inline-flex;
-              animation: ticker-scroll 360s linear infinite;
+              animation: ticker-scroll 90s linear infinite;
             }
             .animate-ticker-scroll:hover {
               animation-play-state: paused;
