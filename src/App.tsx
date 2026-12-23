@@ -134,7 +134,7 @@ export default function App() {
           {/* TECHNICAL FOOTER BAR */}
           <footer className="mt-16 border-t border-black/15 pt-8 text-[10px] font-mono uppercase tracking-widest text-[#1A1A1A]/60 flex flex-col md:flex-row md:justify-between md:items-center gap-4">
             <div className="space-y-1">
-              <p className="font-black text-[#1A1A1A]">Hold The W • Your Independent Source for Women's Football • © 2024-2026 • <a href="/issue-28.html" target="_blank" rel="noopener noreferrer" className="hover:text-[#8b0000] hover:underline font-bold">Previous Issue</a></p>
+              <p className="font-black text-[#1A1A1A]">Hold The W • Your Independent Source for Women's Football • © 2024-2026 • <a href="/issue-28.html" target="_blank" rel="noopener noreferrer" className="hover:text-[#8b0000] hover:underline font-bold">Previous Issue (Issue #28)</a></p>
             </div>
             <div className="flex items-center gap-4 text-[9px] font-mono tracking-widest">
               <span className="opacity-40 uppercase">Socials:</span>
